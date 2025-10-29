@@ -1,0 +1,118 @@
+---
+title: "Data4All: A Data Skills Day of Two Halves"
+author: 
+  - "Part 1: E-Portfolios & Employability - Showcasing Your Skills for the Future"
+  - "Part 2: Q-Step Celebration Event - Celebrating 12 Years and 380 Data Fellows" 
+  - "School of Social Sciences, The University of Manchester"
+date: "29 October 2025"
+output:
+  prettydoc::html_pretty:
+    theme: Cayman
+    highlight: github
+---
+
+# **Welcome to Data4All 2025!**
+### *A Data Skills Day of Two Halves*
+
+Join us for an inspiring day of learning, reflection, and celebration bringing together students, alumni, academics, and industry professionals to explore the power of data skills in education, research, and employment.  
+
+This year’s **Data4All** includes two connected events:  
+- **Part 1:** *E-Portfolios & Employability – Showcasing Your Skills for the Future*  
+- **Part 2:** *Q-Step 2025: Celebrating 12 Years and 380 Data Fellows*  
+
+Whether you’re a student building your data portfolio, an academic exploring experiential learning, or an employer interested in data-driven collaboration, this is the event for you.  
+
+---
+
+## **Event Details**
+- **Date:** Wednesday, 29 October 2025  
+- **Time:** 11:00 – 17:00 GMT
+- **Location:** 
+  [Samuel Alexander Building](https://www.google.com/maps/place/Samuel+Alexander+Building/data=!4m2!3m1!1s0x0:0x332a347c0f8f9bc?sa=X&ved=1t:2428&ictx=111), University of Manchester 
+
+::: {.callout-note appearance="simple" style="color: #1e8449; background-color: #e8f6ec;"}
+**Please note:** The morning workshop (11:00–12:30) will take place in the **Arthur Lewis Building (ALB), Room 30/31**, before the main event continues in the **Samuel Alexander Building**.
+:::
+---
+
+## **Agenda**
+
+### **Part 1 – Data4All Workshop**
+**E-Portfolios & Employability: Showcasing Your Skills for the Future**  
+  **11:00 – 12:30** *with tea and biscuits*  
+  Location: [Arthur Lewis Building](https://www.google.com/search?q=arthur+lewis+building+map&sca_esv=b3c9e961bcc05c16&rlz=1C5GCCM_en&ei=W0T_aLjNEOOhhbIP1tncsQI&ved=0ahUKEwj45qaGkcSQAxXjUEEAHdYsNyYQ4dUDCBA&uact=5&oq=arthur+lewis+building+map&gs_lp=Egxnd3Mtd2l6LXNlcnAiGWFydGh1ciBsZXdpcyBidWlsZGluZyBtYXAyBRAAGIAEMgUQABjvBTIIEAAYgAQYogQyCBAAGIAEGKIEMggQABiABBiiBEj2CFD_AVjZBXABeACQAQCYAZ0BoAHABaoBAzAuNbgBA8gBAPgBAZgCBaAC0ATCAgoQABiwAxjWBBhHwgINEC4YgAQYsAMYQxiKBcICExAuGIAEGEMYxwEYigUYjgUYrwHCAgoQABiABBhDGIoFwgILEC4YgAQYxwEYrwHCAiIQLhiABBhDGMcBGIoFGI4FGK8BGJcFGNwEGN4EGOAE2AEBwgIUEC4YgAQYkQIYxwEYigUYjgUYrwHCAgYQABgWGB7CAgsQABiABBiGAxiKBZgDAIgGAZAGCboGBggBEAEYFJIHAzEuNKAHtCuyBwMwLjS4B7UEwgcJMC4yLjIuMC4xyAcj&sclient=gws-wiz-serp) (ALB) Room 30/31
+
+Facilitated by [Tatjana Kecojević](https://research.manchester.ac.uk/en/persons/tatjana-kecojevic), Lecturer in Social Statistics, **together with her students**:    
+  - [**Haoyu Xiao**]()        
+  - [**Mehak Mittal**](https://www.linkedin.com/in/maanmittal/)     
+  - [**Xiaoyu Shen**]()   
+  - [**Zayn Iskandar**](https://www.linkedin.com/in/zayn-iskandar-3b3b29331/)   
+  - [**Zhengyang Wu**](https://www.linkedin.com/in/zhengyang-wu-career/)    
+from the BA Economic and Social Studies and BA Social Sciences programmes.    
+Learn how to build your e-portfolio, highlight your data skills, and create a professional profile that reflects your academic and practical experience.  
+
+<div style="border-left: 4px solid #2ecc71; background-color:#e8f6ec; padding:10px;">
+💻📊 <b>Note:</b> Please bring your own laptop (preferably charged), as this will be a hands-on workshop.<br><br>
+Please note that the sessions are independent, so we don’t expect everyone registered for the event to attend the 11:00 workshop unless they feel it would be beneficial and would like to learn more about using GitHub for e-portfolios.
+</div>
+
+---
+
+### **Part 2 – Q-Step 2025: Celebrating 12 Years and 380 Data Fellows**
+A showcase of student achievements, partnerships, and the impact of experiential learning in data education.  
+
+- **13:00 – 13:30**: **Opening Words**  
+  *Prof. [Jackie Carter](https://personalpages.manchester.ac.uk/staff/Jackie.Carter/) (Q-Step Director), Prof. [Claire Alexander](https://www.manchester.ac.uk/about/governance/structure/board-governors/members/claire-alexander/) (Head of School), [Simon Gallacher](https://www.linkedin.com/in/simongallacher/?originalSubdomain=uk) (Former [Q-Step Programme](https://www.nuffieldfoundation.org/students-teachers/q-step#:~:text=Q%2DStep%20Centres%20deliver%20quantitative,provide%20links%20to%20Masters%20degrees.) Manager)*     
+  Location: Sam Alex Theatre  
+
+- **13:30 - 13:45**: **What did Q-Step do for You?**   
+  *Jackie in conversation with former Q-Step data fellows*    
+   Location: Sam Alex Theatre  
+
+- **13:45 - 14:45**: **“Finding our Ikigai with Unit-M"**    
+  *Workshop led by Unit-M with all participants*     
+    Location: Sam Alex Theatre  
+
+- **14:45 – 15:30**: **Poster Break**   
+  *Poster viewing, tea and refreshments*    
+  Location: Sam Alex Foyer 
+
+- **15:30 – 15:45**: **Q-Step lecturers’ reflections – why does experiential learning matter?**     
+  Presenters: [Patrycja Strycharczuk](https://personalpages.manchester.ac.uk/advanced.php?dn=cn%3DPatrycja+Strycharczuk%2Bumanroleid%3D242207%2Cou%3DLinguistics+and+English+Language%2Cou%3DSchool+of+Arts%5C%2C+Languages+and+Cultures%2Cou%3DFaculty+of+Humanities%2Cou%3DPeople%2Co%3DUniversity+of+Manchester%2Cc%3DGB&employeeType=STAFF&action=read&form_input=Submit), [Marta Cantijoch Cunill](https://research.manchester.ac.uk/en/persons/marta.cantijoch)     
+  Location: Sam Alex A101 
+
+- **15:45 – 16:00**: **3-minute Data Fellow presentations**     
+   **[Zahra Sachikonye](https://www.linkedin.com/in/zahra-sachikonye-512491238/)** ([Ditchley Foundation](https://www.ditchley.com/))   
+    **[Yichen Liu](https://www.linkedin.com/in/yichensusyliu/?originalSubdomain=uk)** ([VCFSE](https://www.healthinnowest.net/our-work/supporting-innovation/vcfse/))   
+    **[Fred Smith](https://www.linkedin.com/in/fred-smith-100141263/)** ([Manchester City Council](https://www.manchester.gov.uk/))   
+    **[Angus Mayo](https://www.linkedin.com/in/angus-mayo-586507203/)** ([National Centre for Social Research](https://natcen.ac.uk/))    
+  Location: Sam Alex A101 
+
+- **16:00 – 16:15**: **Value of Data Skills in the Workplace - open discussion**    
+  Location: Sam Alex A101 
+
+- **16:15 – 16:30**: **Final Reflections and Looking to the Future**        
+  Location: Sam Alex A101 
+
+- **16:30 – 17:00**: **Champagne in Foyer 🥂🍾**    
+  Location: Sam Alex Foyer 
+
+---
+
+## **Registration**
+Please register in advance via **[Eventbrite](https://www.eventbrite.co.uk/e/data4all-a-data-skills-day-of-two-halves-tickets-1801946553649?aff=oddtdtcreator)** to secure your spot.  
+Spaces are limited for the morning workshop.  
+
+---
+
+## **Contact**
+For inquiries or additional information, feel free to reach out to:  
+- [Jackie Carter](mailto:jackie.carter@manchester.ac.uk) – Afternoon session lead  
+- [Tatjana Kecojevic](mailto:tatjana.kecojevic@manchester.ac.uk) – Morning workshop lead  
+- [Belen Matos Perales](mailto:belen.matosperales@manchester.ac.uk) – Event Coordination  
+
+---
+
+**Join us for a day that celebrates data in action: from skills to stories, from classrooms to careers.**  
+  
+Be part of **Data4All 2025** and see how data connects people, ideas, and opportunities.  
